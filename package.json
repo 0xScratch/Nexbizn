@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.0.2",
-    "next": "^16.3.6"
+    "next": "^16.4.5"
   },
   "pnpm": {
     "ignoredBuiltDependencies": [
